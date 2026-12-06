@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.o
+*.out
+.fmh_build_*
+.DS_Store
+engines/vdw_polychromatic_tabu
