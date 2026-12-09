@@ -7,7 +7,7 @@
 
 **Verification-gated C++17 & Python search harness for breaking open combinatorial, geometric, and algebraic bounds on commodity CPUs.**
 
-Built by **Shlok Bendkule (l4rp7)** · [Portfolio](https://l4rp7.github.io/) · [ORCID `0009-0004-8376-4387`](https://orcid.org/0009-0004-8376-4387) · [Zenodo Archive `10.5281/zenodo.24713498`](https://doi.org/10.5281/zenodo.24713498) · [Preprint `aiXiv:2612.02722`](https://aixiv.online/abs/2612.02722) · [Full Proofs Archive](https://github.com/l4rp7/formal-conjectures-proofs)
+Built by **Shlok Bendkule (l4rp7)** · [Portfolio](https://l4rp7.github.io/) · [ORCID `0009-0004-8376-4387`](https://orcid.org/0009-0004-8376-4387) · [Zenodo Archive `10.5281/zenodo.24713498`](https://doi.org/10.5281/zenodo.24713498) · [Preprint `aiXiv:2612.02722`](https://aixiv.online/abs/2612.02722) · [VdW Preprint `10.5281/zenodo.25018754`](https://doi.org/10.5281/zenodo.25018754) · [Cubes Preprint `10.5281/zenodo.25019136`](https://doi.org/10.5281/zenodo.25019136) · [Full Proofs Archive](https://github.com/l4rp7/formal-conjectures-proofs)
 
 ---
 
