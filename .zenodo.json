@@ -1,0 +1,21 @@
+{
+  "title": "frontier-math-harness: Verification-Gated C++17 & Python Search Harness for Breaking Open Combinatorial, Geometric, and Algebraic Bounds",
+  "upload_type": "software",
+  "description": "Verification-gated C++17 and Python search harness for breaking open combinatorial, geometric, and algebraic bounds on commodity CPUs.",
+  "creators": [
+    {
+      "name": "Bendkule, Shlok",
+      "orcid": "0009-0004-8376-4387"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "combinatorics",
+    "discrete geometry",
+    "coding theory",
+    "Ramsey theory",
+    "tabu search",
+    "C++17",
+    "Python"
+  ]
+}
