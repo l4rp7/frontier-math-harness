@@ -1,13 +1,13 @@
 # frontier-math-harness
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24713498.svg)](https://doi.org/10.5281/zenodo.24713498)
+[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25083216.svg)](https://doi.org/10.5281/zenodo.25083216)
 [![aiXiv:2612.02722](https://img.shields.io/badge/aiXiv-2612.02722-B91C1C.svg)](https://aixiv.online/abs/2612.02722)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--8376--4387-a6ce39.svg)](https://orcid.org/0009-0004-8376-4387)
 
 **Verification-gated C++17 & Python search harness for breaking open combinatorial, geometric, and algebraic bounds on commodity CPUs.**
 
-Built by **Shlok Bendkule (l4rp7)** · [Portfolio](https://l4rp7.github.io/) · [ORCID `0009-0004-8376-4387`](https://orcid.org/0009-0004-8376-4387) · [Zenodo Archive `10.5281/zenodo.24713498`](https://doi.org/10.5281/zenodo.24713498) · [Preprint `aiXiv:2612.02722`](https://aixiv.online/abs/2612.02722) · [VdW Preprint `10.5281/zenodo.25018754`](https://doi.org/10.5281/zenodo.25018754) · [Cubes Preprint `10.5281/zenodo.25019136`](https://doi.org/10.5281/zenodo.25019136) · [Full Proofs Archive](https://github.com/l4rp7/formal-conjectures-proofs)
+Built by **Shlok Bendkule (l4rp7)** · [Portfolio](https://l4rp7.github.io/) · [ORCID `0009-0004-8376-4387`](https://orcid.org/0009-0004-8376-4387) · [Software DOI `10.5281/zenodo.25083216`](https://doi.org/10.5281/zenodo.25083216) · [Proofs Archive `10.5281/zenodo.24713497`](https://doi.org/10.5281/zenodo.24713497) · [Preprint `aiXiv:2612.02722`](https://aixiv.online/abs/2612.02722) · [VdW Preprint `10.5281/zenodo.25018754`](https://doi.org/10.5281/zenodo.25018754) · [Cubes Preprint `10.5281/zenodo.25019136`](https://doi.org/10.5281/zenodo.25019136) · [Full Proofs Archive](https://github.com/l4rp7/formal-conjectures-proofs)
 
 ---
 
